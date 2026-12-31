@@ -59,8 +59,8 @@ export function RulesDialog({ open, onClose }: RulesDialogProps) {
 
         <div className="rules-body" tabIndex={0} aria-label="Calculator rules">
           <p className="rules-lead">
-            A static helper for the Rice Cake Cup vote. Type in your tickets and the five win
-            chances on the board; it does the math and never sends a vote.
+            A static helper for the Rice Cake Cup vote. Type in your available votes and the five win
+            chances on the board.
           </p>
 
           <section className="rules-section" aria-labelledby="rules-inputs">
@@ -193,14 +193,12 @@ export function RulesDialog({ open, onClose }: RulesDialogProps) {
 
           <p className="rules-source">
             <Info size={13} strokeWidth={2.2} aria-hidden="true" />
-            An independent, offline calculator. It does not place votes, connect to the game, or
-            promise a profit. Actual odds, caps and settlement follow the live Rice Cake Cup
-            event rules.
+            The calculator follows the rules from Talesrunner.
           </p>
         </div>
 
         <footer className="rules-foot">
-          <span>Static · runs entirely in your browser</span>
+          <span>RiceCakeCalculator</span>
           <button type="button" className="blue-button" onClick={onClose}>
             Back to the calculator
           </button>
